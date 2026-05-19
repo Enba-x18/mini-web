@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+    <title>Mini Browser</title>
+
+    <!-- CSS -->
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- PWA -->
+
+    <link rel="manifest"
+    href="manifest.json">
+
+    <meta name="theme-color"
+    content="#0f172a">
+
+    <!-- GOOGLE ANALYTICS -->
+
+    <script async
+    src="https://www.googletagmanager.com/gtag/js?id=G-31496KNJD4">
+    </script>
+
+    <script>
+
+        window.dataLayer =
+        window.dataLayer || [];
+
+        function gtag(){
+            dataLayer.push(arguments);
+        }
+
+        gtag('js', new Date());
+
+        gtag('config',
+        'G-31496KNJD4');
+
+    </script>
+
+</head>
+
+<body>
+
+    <!-- TOP BAR -->
+
+    <div class="topbar">
+
+        <button onclick="goBack()">
+            ⬅
+        </button>
+
+        <button onclick="goForward()">
+            ➡
+        </button>
+
+        <button onclick="refreshPage()">
+            ⟳
+        </button>
+
+        <button onclick="goHome()">
+            🏠
+        </button>
+
+        <input
+            type="text"
+            id="urlBox"
+            placeholder="Search or enter URL">
+
+        <button onclick="loadWebsite()">
+            GO
+        </button>
+
+    </div>
+
+    <!-- HOME PAGE -->
+
+    <div class="homePage">
+
+        <h1>
+            Mini Browser
+        </h1>
+
+        <p>
+            Welcome to Tamil creation
+        </p>
+
+    </div>
+
+    <!-- JAVASCRIPT -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
